@@ -1,13 +1,13 @@
 class Bt < Formula
   desc "Track and restore project snapshots"
   homepage "https://github.com/backtrackstudio/bt"
-  version "0.3.2"
+  version "0.4.1"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/backtrackstudio/homebrew-backtrack/releases/download/v0.3.2/bt-aarch64-apple-darwin.tar.gz"
-      sha256 "8bbb98bc33d8dca7fb19d4c255b35bd46741225e2aabe4487e6059b5479c31b9"
+      url "https://github.com/backtrackstudio/homebrew-backtrack/releases/download/v0.4.1/bt-aarch64-apple-darwin.tar.gz"
+      sha256 "9d29566ea38c8f15f202b27291c95fa28ff69c1a20af288c5d43492ce673c3ad"
     end
   end
 
